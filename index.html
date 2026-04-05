@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Math</title>
+  </head>
+  <body
+    class="min-h-screen overflow-x-hidden bg-gradient-to-br from-slate-950 via-indigo-950 to-fuchsia-900 text-slate-100"
+  >
+    <div
+      class="flex min-h-screen w-full items-center justify-center px-4 py-8 sm:px-6"
+    >
+      <div
+        class="w-full max-w-full sm:max-w-xl overflow-hidden rounded-[2rem] border border-white/10 bg-white/10 p-6 text-center shadow-[0_30px_80px_-40px_rgba(0,0,0,0.9)] backdrop-blur-xl sm:p-10"
+      >
+        <h1 class="text-4xl font-extrabold tracking-tight sm:text-5xl">
+          Love Calculator
+        </h1>
+        <p class="mt-4 text-base text-slate-200/90 sm:text-lg">
+          Refresh the page to play again and see your fun love score.
+        </p>
+      </div>
+    </div>
+
+    <script>
+      const randomNumber = Math.random() * 100;
+      const roundedNumber = Math.floor(randomNumber);
+
+      const name = prompt("What is your name?");
+      const crushName = prompt("What is your crush's name?");
+
+      function loveCalculator(name1, name2) {
+        if (roundedNumber <= 33) {
+          alert(
+            `Your love score is ${roundedNumber}%. ${name1}, ${name2} doesn't like you at all. Just forget about ${name2} 😎`,
+          );
+        } else if (roundedNumber > 33 && roundedNumber <= 66) {
+          alert(
+            `Your love score is ${roundedNumber}%. ${name1}, ${name2} likes you. You have a good chance of being together.`,
+          );
+        } else {
+          alert(
+            `Your love score is ${roundedNumber}%. ${name1}, ${name2} is madly in love with you. You are a perfect match!`,
+          );
+        }
+      }
+      loveCalculator(name, crushName);
+    </script>
+  </body>
+</html>
